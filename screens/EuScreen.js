@@ -3,21 +3,21 @@ import { Text, View, Button, StyleSheet, Image } from 'react-native';
 export default function EuScreen({ navigation }) {
     return (
         <View style={estilos.pagina} >
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between', width: '60%', marginBottom: 20 }}> 
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20, gap: 20 }}> 
                 <View style={estilos.individuo}>
-                    {/* <Image> */}
+                    <Image style={estilos.foto} source={require('../assets/fotos/eu.jpeg')} />
 
                     <Button
-                        title="Mãe"
+                        title="Autenita dos Anjos (★1965 - ✞2024)"
                         onPress={ () => navigation.navigate('MaeScreen') }
                     />
                 </View>
 
                 <View style={estilos.individuo}>
-                    {/* <Image> */}
-                    
+                    <Image style={estilos.foto} source={require('../assets/fotos/eu.jpeg')} />
+
                     <Button
-                        title="Pai"
+                        title="Antonio Aparecido (★1960 - ?)"
                         onPress={ () => navigation.navigate('PaiScreen') }
                     />
                 </View>
@@ -26,7 +26,7 @@ export default function EuScreen({ navigation }) {
             <View style={estilos.individuo}>
                 <Image style={estilos.foto} source={require('../assets/fotos/eu.jpeg')} />
 
-                <Text style={estilos.nome}>Lucas Anjos dos Santos (1995 - ?)</Text>
+                <Text style={estilos.nome}>Lucas Anjos dos Santos (★1995 - ?)</Text>
             </View>
 
         </View>
@@ -50,7 +50,8 @@ const estilos = StyleSheet.create({
     },
     foto: {
         width: 200,
-        height: 300,
+        height: 250,
+        marginBottom: 10,
     },
     nome: {
         fontSize: 17,
